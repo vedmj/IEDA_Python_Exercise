@@ -17,5 +17,9 @@ output of E8 : https://github.com/user-attachments/assets/d0f48dc5-6c58-4410-93c
                 R = 0.001515151515151523 kilo ohm
 output of E9: https://github.com/user-attachments/assets/4a6c8da0-9156-432b-b5d7-242f15e93a83"
 
+output of E10: Vth =1.8999999999999981V
+"https://github.com/user-attachments/assets/a2862727-3ae6-4f2d-9b71-869544fb72d5" 
+
+
 
 
