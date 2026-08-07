@@ -4,3 +4,6 @@ numpy : 2.5.1
 pandas : 3.0.5
 matplotlib: 3.11.1
 sample plot output:https://github.com/user-attachments/assets/eaec71a3-c438-4e51-862f-cec7f2d89c83
+
+output of gitlog : https://github.com/user-attachments/assets/0ab41a5a-d857-405a-b6aa-1e5e87c31b2b
+
