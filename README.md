@@ -11,4 +11,6 @@ d48f069 has travelled the round way from cloned folder to orginal folder
 
 output of E6 : https://github.com/user-attachments/assets/b0cdae2f-3f68-4f4b-97a0-582020e6a86e 
 
+output of E7 : https://github.com/user-attachments/assets/c5c91447-d1ad-4b21-97af-233f4277c445
+
 
