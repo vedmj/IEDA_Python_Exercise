@@ -9,3 +9,6 @@ output of gitlog : https://github.com/user-attachments/assets/0ab41a5a-d857-405a
 
 d48f069 has travelled the round way from cloned folder to orginal folder
 
+output of E6 : https://github.com/user-attachments/assets/b0cdae2f-3f68-4f4b-97a0-582020e6a86e 
+
+
