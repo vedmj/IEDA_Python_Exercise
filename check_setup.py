@@ -13,5 +13,5 @@ print("My ROll NO: 25EC01050")
 
 plt.plot([0, 1, 2, 3], [0, 1, 4, 9], marker="o")
 plt.title("If you can see this window, the setup works")
-plt.xlabel("X"); plt.ylabel("x squared")
+plt.xlabel("x"); plt.ylabel("x squared")
 plt.show()
