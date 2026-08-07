@@ -13,4 +13,8 @@ output of E6 : https://github.com/user-attachments/assets/b0cdae2f-3f68-4f4b-97a
 
 output of E7 : https://github.com/user-attachments/assets/c5c91447-d1ad-4b21-97af-233f4277c445
 
+output of E8 : https://github.com/user-attachments/assets/d0f48dc5-6c58-4410-93c3-48f39eaa0534 
+                R = 0.001515151515151523 kilo ohm
+
+
 
