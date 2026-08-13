@@ -29,10 +29,11 @@ plt.grid(True)
 plt.savefig('E12_MOSFET_lvl_1_Model', dpi=350)
 
 plt.figure(2)
+
 for vgs in vgs_list:
     id_l1 = np.where(vds < (vgs - Vt),
-                     beta * ((vgs - Vt) * vds - 0.5 * vds**2),
-                     0.5 * beta * (vgs - Vt)**2*(1+l*vds))
+                     beta * ((vgs - Vt) * vds - 0.5 * vds**2)*(1+l*vds),
+                     0.5 * beta * (vgs - Vt)**2*(1+l*(vds)))
     id_l1 = np.maximum(id_l1, 0)
     plt.plot(vds, id_l1, label=f'VGS={vgs}V (SPICE Level 3)')
 
