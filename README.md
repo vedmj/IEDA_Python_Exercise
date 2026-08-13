@@ -23,7 +23,7 @@ output of E10: Vth =1.8999999999999981V
 output 0f E11: https://github.com/user-attachments/assets/a0215819-475c-40f9-b68b-d98d2918b35d
 
 output of E12: a) https://github.com/user-attachments/assets/02902641-4d80-4e26-b236-c5395b435876
-               b) https://github.com/user-attachments/assets/50d7971f-3cee-4dd0-ac01-f1be87f9abcc
+               b) https://github.com/user-attachments/assets/b5185096-15cd-44cd-a059-6f4a5008f87a
 
 
 
