@@ -22,8 +22,9 @@ output of E10: Vth =1.8999999999999981V
 
 output 0f E11: https://github.com/user-attachments/assets/a0215819-475c-40f9-b68b-d98d2918b35d
 
-output of E12: a) https://github.com/user-attachments/assets/02902641-4d80-4e26-b236-c5395b435876
-               b) https://github.com/user-attachments/assets/b5185096-15cd-44cd-a059-6f4a5008f87a
+output of E12: a) https://github.com/user-attachments/assets/6aba3825-62ed-435d-92f9-f321ff4bc018
+               b) https://github.com/user-attachments/assets/a1373142-af39-4448-aa34-df5a7f3aa774
+
 
 Output of Bonus task: a)https://github.com/user-attachments/assets/69deeec4-1a79-45f9-ac3d-f3cf61ba7cf4
                       b)https://github.com/user-attachments/assets/acd9e29b-db56-4cb1-a6ba-d06973c28739
