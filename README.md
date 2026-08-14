@@ -27,7 +27,7 @@ output of E12: a) https://github.com/user-attachments/assets/6aba3825-62ed-435d-
 
 
 Output of Bonus task: a)https://github.com/user-attachments/assets/69deeec4-1a79-45f9-ac3d-f3cf61ba7cf4
-                      b)https://github.com/user-attachments/assets/acd9e29b-db56-4cb1-a6ba-d06973c28739
+                      b)https://github.com/user-attachments/assets/7108f583-2da2-4986-9e87-d3ad5ae28e32
                       Explanation: The logarithmic plot reveals the exponential behavior  whereas the linear plot squashes the lower-current curves 
                       c)https://github.com/user-attachments/assets/7801f02b-f960-4150-b474-ca576203feb3
 
